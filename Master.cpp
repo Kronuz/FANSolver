@@ -592,7 +592,7 @@ void CMaster::OnRButtonUp(UINT nFlags, CPoint point)
 	CMenu popup;
 	popup.CreatePopupMenu();
 	popup.AppendMenu(MF_STRING,IDD_POPUP_A,"&Recuperar");
-	popup.AppendMenu(MF_STRING,IDD_POPUP_B,"&Encojer");
+	popup.AppendMenu(MF_STRING,IDD_POPUP_B,"&Encoger");
 	popup.AppendMenu(MF_STRING,IDD_POPUP_C,"&Minimizar");
 	popup.AppendMenu(MF_SEPARATOR);
 	popup.AppendMenu(MF_STRING,IDD_POPUP_D,"&Cerrar");
