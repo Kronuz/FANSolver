@@ -19,8 +19,8 @@ download but is Microsoft's to distribute, so it is not in this repository.
 
 ## Read more
 
-[FANSolver](https://kronuz.github.io/projects/early-work/fansolver/) on my blog.
+[FANSolver](https://kronuz.com/projects/early-work/fansolver/) on my blog.
 
-Part of my [early work](https://kronuz.github.io/projects/early-work/), the projects from my first website, recovered from an old backup.
+Part of my [early work](https://kronuz.com/projects/early-work/), the projects from my first website, recovered from an old backup.
 
 Released under the MIT license, see `LICENSE`.
